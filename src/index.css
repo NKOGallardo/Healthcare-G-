@@ -1,0 +1,5 @@
+/* Base resets. Core styling resides in src/styles/App.css */
+body {
+  margin: 0;
+  padding: 0;
+}

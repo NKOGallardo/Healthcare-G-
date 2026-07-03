@@ -1,0 +1,193 @@
+/* HealthAI CSS Variables & Theme Configuration */
+
+:root {
+  /* Font Families */
+  --font-primary: 'Inter', system-ui, -apple-system, sans-serif;
+  
+  /* Layout Spacing */
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
+  --spacing-xxl: 3rem;
+  --max-width: 1200px;
+  
+  /* Border Radius */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-full: 9999px;
+
+  /* Standard Transitions */
+  --transition-fast: 0.15s ease;
+  --transition-normal: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 0.5s ease;
+
+  /* --- LIGHT MODE (DEFAULT) --- */
+  --color-primary: #0d9488; /* Soft Teal */
+  --color-primary-hover: #0f766e;
+  --color-secondary: #2563eb; /* Soft Blue */
+  --color-accent: #06b6d4; /* Teal Accent */
+  
+  --bg-primary: #f8fafc;
+  --bg-secondary: #f0f9ff;
+  --bg-glass: rgba(255, 255, 255, 0.7);
+  --bg-glass-hover: rgba(255, 255, 255, 0.85);
+  --border-glass: rgba(13, 148, 136, 0.15);
+  
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --text-inverse: #ffffff;
+  
+  --gradient-brand: linear-gradient(135deg, #0d9488 0%, #2563eb 100%);
+  --gradient-brand-hover: linear-gradient(135deg, #0f766e 0%, #1d4ed8 100%);
+  --gradient-glow: radial-gradient(circle at 50% 50%, rgba(13, 148, 136, 0.15) 0%, rgba(37, 99, 235, 0.05) 50%, transparent 100%);
+
+  --shadow-sm: 0 2px 8px rgba(13, 148, 136, 0.05);
+  --shadow-md: 0 10px 30px rgba(37, 99, 235, 0.06);
+  --shadow-lg: 0 20px 40px rgba(37, 99, 235, 0.1);
+  --shadow-focus: 0 0 0 3px rgba(13, 148, 136, 0.35);
+
+  --message-user-bg: #e0f2fe;
+  --message-user-text: #0369a1;
+  --message-ai-bg: #f0fdfa;
+  --message-ai-text: #0f766e;
+  
+  /* Disclaimer Colors */
+  --disclaimer-bg: #fff1f2;
+  --disclaimer-border: #fca5a5;
+  --disclaimer-text: #991b1b;
+}
+
+/* --- DARK MODE --- */
+[data-theme="dark"] {
+  --color-primary: #14b8a6; /* Brighter Teal */
+  --color-primary-hover: #2dd4bf;
+  --color-secondary: #3b82f6;
+  --color-accent: #22d3ee;
+  
+  --bg-primary: #0b0f19;
+  --bg-secondary: #0f172a;
+  --bg-glass: rgba(15, 23, 42, 0.7);
+  --bg-glass-hover: rgba(15, 23, 42, 0.85);
+  --border-glass: rgba(20, 184, 166, 0.25);
+  
+  --text-primary: #f8fafc;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --text-inverse: #0b0f19;
+  
+  --gradient-brand: linear-gradient(135deg, #14b8a6 0%, #3b82f6 100%);
+  --gradient-brand-hover: linear-gradient(135deg, #2dd4bf 0%, #60a5fa 100%);
+  --gradient-glow: radial-gradient(circle at 50% 50%, rgba(20, 184, 166, 0.2) 0%, rgba(59, 130, 246, 0.08) 50%, transparent 100%);
+
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 10px 30px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 20px 40px rgba(0, 0, 0, 0.5);
+  --shadow-focus: 0 0 0 3px rgba(20, 184, 166, 0.5);
+
+  --message-user-bg: #1e3a8a;
+  --message-user-text: #e0f2fe;
+  --message-ai-bg: #115e59;
+  --message-ai-text: #ccfbf1;
+  
+  --disclaimer-bg: #450a0a;
+  --disclaimer-border: #991b1b;
+  --disclaimer-text: #fecdd3;
+}
+
+/* --- HIGH CONTRAST MODE --- */
+[data-contrast="high"] {
+  --color-primary: #0000ff;
+  --color-primary-hover: #00008b;
+  --color-secondary: #00008b;
+  --color-accent: #00ffff;
+  
+  --bg-primary: #ffffff;
+  --bg-secondary: #ffffff;
+  --bg-glass: #ffffff;
+  --bg-glass-hover: #f1f5f9;
+  --border-glass: #000000;
+  
+  --text-primary: #000000;
+  --text-secondary: #000000;
+  --text-muted: #111111;
+  --text-inverse: #ffffff;
+  
+  --gradient-brand: none;
+  --gradient-brand-hover: none;
+  --gradient-glow: none;
+  background-image: none !important;
+  background-color: #ffffff !important;
+  
+  --shadow-sm: none;
+  --shadow-md: none;
+  --shadow-lg: none;
+  --shadow-focus: 0 0 0 4px #000000;
+  
+  --message-user-bg: #ffffff;
+  --message-user-text: #000000;
+  --message-ai-bg: #ffffff;
+  --message-ai-text: #000000;
+  
+  --border-width-hc: 2px;
+  
+  --disclaimer-bg: #ffffff;
+  --disclaimer-border: #000000;
+  --disclaimer-text: #000000;
+}
+
+/* High Contrast Dark mode integration */
+[data-theme="dark"][data-contrast="high"] {
+  --color-primary: #00ffff;
+  --color-primary-hover: #e0ffff;
+  --color-secondary: #00ffff;
+  --color-accent: #ffff00;
+  
+  --bg-primary: #000000;
+  --bg-secondary: #000000;
+  --bg-glass: #000000;
+  --bg-glass-hover: #1e293b;
+  --border-glass: #ffffff;
+  
+  --text-primary: #ffffff;
+  --text-secondary: #ffffff;
+  --text-muted: #e2e8f0;
+  --text-inverse: #000000;
+  
+  --message-user-bg: #000000;
+  --message-user-text: #ffffff;
+  --message-ai-bg: #000000;
+  --message-ai-text: #ffffff;
+
+  --disclaimer-bg: #000000;
+  --disclaimer-border: #ffffff;
+  --disclaimer-text: #ffffff;
+}
+
+/* --- LARGE TEXT MODE --- */
+[data-text-size="large"] {
+  font-size: 20px !important;
+}
+
+[data-text-size="large"] h1 {
+  font-size: 3.5rem !important;
+}
+
+[data-text-size="large"] h2 {
+  font-size: 2.2rem !important;
+}
+
+[data-text-size="large"] h3 {
+  font-size: 1.8rem !important;
+}
+
+[data-text-size="large"] p,
+[data-text-size="large"] li,
+[data-text-size="large"] button,
+[data-text-size="large"] input,
+[data-text-size="large"] textarea {
+  font-size: 1.25rem !important;
+}
